@@ -10,3 +10,4 @@ My fandoms are:
 Harry Potter, Forsaken, KPDH, Miraculous(rip fandom), and random stuff
 
 I mostly play rblx 
+ w2i
